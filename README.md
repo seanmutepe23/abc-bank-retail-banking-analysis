@@ -72,7 +72,7 @@ The Power BI report consists of seven pages covering retail banking performance,
 
 ### 6. Additional Banking Report
 
-![Banking Report 02](./screenshots/06_Banking_Report_02.png)
+![Banking Report 01](screenshots/06_Banking_Report_01.png)
 
 ### 7. Additional Banking Report
 
