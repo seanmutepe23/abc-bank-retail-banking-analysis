@@ -76,7 +76,7 @@ The Power BI report consists of seven pages covering retail banking performance,
 
 ### 7. Additional Banking Report
 
-![Banking Report 03](./screenshots/07_Banking_Report_03.png)
+![Banking Report 02](screenshots/07_Banking_Report_02.png)
 
 **Interactive Report:** The complete Power BI `.pbix` file is available in the `powerbi` folder.
 
